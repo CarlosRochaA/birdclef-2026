@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Poetry
+.poetry/
+
+# Data
+data/raw/
+data/external/
+data/processed/
+data/folds/
+
+# Artifacts
+artifacts/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.pkl
+*.joblib
+submission.csv
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Kaggle credentials
+kaggle.json
