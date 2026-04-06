@@ -78,7 +78,23 @@ No subir `data/raw/` al repositorio.
 
 Para descargar la competencia:
 
+Descargar kaggle.json desde:
+https://www.kaggle.com/settings/account
+
+## Kaggle CLI (fuera de Poetry)
+
 ```bash
+sudo apt update
+sudo apt install python3-pip -y
+pip3 install --user kaggle
+
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
+source ~/.bashrc
+
+mkdir -p ~/.kaggle
+mv /mnt/c/Users/TU_USUARIO/Downloads/kaggle.json ~/.kaggle/
+chmod 600 ~/.kaggle/kaggle.json
+
 kaggle competitions download -c birdclef-2026
 unzip birdclef-2026.zip -d data/raw/
 ```
